@@ -1,0 +1,6 @@
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\bin\Debug\MuKP.exe
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\bin\Debug\MuKP.pdb
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\obj\Debug\MuKP.csproj.AssemblyReference.cache
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\obj\Debug\MuKP.csproj.CoreCompileInputs.cache
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\obj\Debug\MuKP.exe
+C:\Users\jeroe\RiderProjects\MuKP\MuKP\obj\Debug\MuKP.pdb
